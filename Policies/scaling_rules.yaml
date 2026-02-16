@@ -1,0 +1,7 @@
+policies:
+  - scaling_aspects:
+      type: tosca.policies.nfv.ScalingAspects
+      properties:
+        aspects:
+          data_processing:
+            max_scale_level: 2
